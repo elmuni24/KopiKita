@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <title>KOPI KITA - Asupan Kopimu!</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Kopi Kita, Kopi Mahasiswa, UMP Purwokerto, Kopi Gula Aren, Americano, Cafe Latte" name="keywords">
+    <meta content="Kopi Kita - Usaha rintisan digital mahasiswa Teknik Informatika UMP. Diskon 20% berlaku setelah voucher diaktifkan." name="description">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+    <!-- Google Font (Fraunces + Plus Jakarta Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- Custom Kopi Kita Theme -->
+    <link href="css/kopikita-theme.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar Start -->
+    <div class="container-fluid p-0 nav-bar">
+        <nav class="navbar navbar-expand-lg bg-none navbar-dark">
+            <a href="index.html" class="navbar-brand px-lg-3 m-0">
+                <h1 class="m-0 text-uppercase text-white">KOPI KITA</h1>
+            </a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Buka navigasi">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                <div class="navbar-nav ms-auto align-items-lg-center py-2 py-lg-0">
+                    <a href="index.html" class="nav-item nav-link active">Home</a>
+                    <a href="about.html" class="nav-item nav-link">Tentang Kami</a>
+                    <a href="service.html" class="nav-item nav-link">Layanan</a>
+                    <a href="menu.html" class="nav-item nav-link">Menu</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Lainnya</a>
+                        <div class="dropdown-menu text-capitalize">
+                            <a href="reservation.html" class="dropdown-item">Pesan Online</a>
+                            <a href="testimonial.html" class="dropdown-item">Testimoni</a>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="nav-item nav-link">Kontak</a>
+                    <a href="#order-section" class="btn btn-primary nav-cta-btn ms-lg-3 mt-2 mt-lg-0">Pesan Sekarang</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- Navbar End -->
+
+    <!-- Carousel Start -->
+    <div class="container-fluid p-0 mb-5">
+        <div id="blog-carousel" class="carousel slide overlay-bottom" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="img/carousel-1.jpg" alt="Kopi Kita Banner 1">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <p class="hero-eyebrow">Pre-Order Kampus &bull; Voucher diskon 20%</p>
+                        <h1 class="display-1 text-white m-0 hero-title">KOPI KITA</h1>
+                        <h4 class="text-white fw-normal mt-2 mb-4">Asupan Kopimu Saat Kejar Deadline &amp; Santai</h4>
+                        <a href="#menu-section" class="btn btn-primary fw-bold px-4 py-2">Lihat Menu</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img class="w-100" src="img/carousel-2.jpg" alt="Kopi Kita Banner 2">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <p class="hero-eyebrow">Harga 8k hanya dengan voucher aktif</p>
+                        <h1 class="display-1 text-white m-0 hero-title">MULAI "10K"</h1>
+                        <h4 class="text-white fw-normal mt-2 mb-4">Aneka Kopi Pilihan Ada Di Menu Kami</h4>
+                        <a href="#order-section" class="btn btn-primary fw-bold px-4 py-2">Pesan Sekarang</a>
+                    </div>
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#blog-carousel" data-bs-slide="prev" aria-label="Slide sebelumnya">
+                <span class="carousel-control-prev-icon"></span>
+            </a>
+            <a class="carousel-control-next" href="#blog-carousel" data-bs-slide="next" aria-label="Slide berikutnya">
+                <span class="carousel-control-next-icon"></span>
+            </a>
+        </div>
+    </div>
+    <!-- Carousel End -->
+
+
+    <!-- About Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="section-title kk-reveal">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Tentang Kami</h4>
+                <h1 class="display-4">Rintisan Mahasiswa TI 2026</h1>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-4 py-0 py-lg-4 kk-reveal">
+                    <h2 class="mb-3">Latar Belakang</h2>
+                    <h6 class="mb-3 text-primary fw-bold">Tugas Kewirausahaan Berbasis Program Studi Teknik Informatika</h6>
+                    <p>Kopi Kita lahir dari kebutuhan sederhana mahasiswa yang butuh asupan kafein saat kejar deadline dan santai, namun tetap ramah di kantong. Kami tidak membuka gerai kafe besar, melainkan memanfaatkan sistem pemesanan digital berbasis web (pre-order &amp; antar area kampus) untuk menghadirkan kopi harian yang praktis dan terjangkau.</p>
+                    <a href="about.html" class="btn btn-secondary fw-bold py-2 px-4 mt-2">Selengkapnya</a>
+                </div>
+                <div class="col-lg-4 py-5 py-lg-0 text-center kk-reveal">
+                    <div class="about-artwork-frame">
+                        <img class="about-cup-img" src="img/about.png" alt="Tentang Kopi Kita">
+                    </div>
+                </div>
+                <div class="col-lg-4 py-0 py-lg-4 kk-reveal">
+                    <h2 class="mb-3">Tujuan</h2>
+                    <p>Menghubungkan produk kopi sederhana dengan pemanfaatan teknologi informasi agar proses pemesanan, perhitungan promo, dan distribusi di lingkungan kampus berjalan cepat serta transparan.</p>
+                    <h6 class="mb-3"><i class="fa fa-check text-primary me-3"></i>Harga promo mulai Rp 8.000 dengan voucher aktif</h6>
+                    <h6 class="mb-3"><i class="fa fa-check text-primary me-3"></i>Pesan praktis lewat web &amp; WhatsApp</h6>
+                    <h6 class="mb-3"><i class="fa fa-check text-primary me-3"></i>Bisa pilih Hot/Ice &amp; takaran gula</h6>
+                    <a href="#order-section" class="btn btn-primary fw-bold py-2 px-4 mt-2">Pesan Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Service Start -->
+    <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="section-title kk-reveal">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Layanan Kami</h4>
+                <h1 class="display-4">Simpel, Digital &amp; Praktis</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-5 kk-reveal">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <div class="service-icon-panel mb-3 mb-sm-0">
+                                <i class="fa fa-truck service-icon" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4>Antar Area Kampus</h4>
+                            <p class="m-0">Lagi sibuk di lab, perpustakaan, atau kelas sekitar UMP? Cukup pesan lewat web, pesanan kami antar langsung ke titik temu tanpa ribet.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5 kk-reveal">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <div class="service-icon-panel mb-3 mb-sm-0">
+                                <i class="fa fa-coffee service-icon" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4>Dibuat Fresh Sesuai Order</h4>
+                            <p class="m-0">Setiap cup Kopi diracik segar berdasarkan pesanan masuk agar rasa tetap konsisten.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5 kk-reveal">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <div class="service-icon-panel mb-3 mb-sm-0">
+                                <i class="fa fa-award service-icon" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4>Harga Ramah Kantong</h4>
+                            <p class="m-0">Dengan voucher 20% aktif, kamu bisa menikmati kopi mulai dari Rp 8.000. Pas untuk teman begadang nugas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5 kk-reveal">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <div class="service-icon-panel mb-3 mb-sm-0">
+                                <i class="fa fa-laptop-code service-icon" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4>Sistem Order Berbasis Web</h4>
+                            <p class="m-0">Implementasi keilmuan Teknik Informatika: pilih menu, varian kopi, level gula, lalu lihat diskon 20% setelah voucher diaktifkan sebelum checkout ke WhatsApp.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Service End -->
+
+
+    <!-- Offer Start -->
+    <div id="promo-section" class="offer container-fluid my-5 py-5 text-center position-relative overlay-top overlay-bottom">
+        <div class="container py-4">
+            <div class="offer-glass-panel glass-panel-dark kk-reveal">
+                <h1 class="display-3 text-primary mb-2">DISKON 20%</h1>
+                <h2 class="text-white mb-3">Promo Spesial Mahasiswa!</h2>
+                <p class="text-white-50 mb-2">Dengan voucher aktif: Americano <strong class="text-white">Rp 8.000</strong> &bull; Cafe Latte &amp; Gula Aren <strong class="text-white">Rp 10.000</strong> (s.d. 31 Desember 2026)</p>
+                <p id="promo-privacy-note" class="small text-white-50 mb-4">Masukkan email dan konfirmasi sudah mengikuti TikTok untuk mengaktifkan voucher di sesi ini. Email hanya formalitas; tidak dikirim atau disimpan.</p>
+                <form id="promo-form" class="mx-auto" style="max-width: 460px;">
+                    <div class="kk-inline-group">
+                        <label class="visually-hidden" for="promo-email">Email kampus atau pribadi</label>
+                        <input type="email" id="promo-email" class="form-control" placeholder="Email kamu" autocomplete="off" aria-describedby="promo-privacy-note" required>
+                        <button class="btn btn-primary fw-bold" type="submit">Aktifkan Voucher</button>
+                    </div>
+                    <div class="form-check text-start mt-3">
+                        <input class="form-check-input voucher-follow-check" type="checkbox" id="promo-follow-confirm" required>
+                        <label class="form-check-label text-white" for="promo-follow-confirm">Saya sudah mengikuti <a class="text-primary fw-bold" href="https://www.tiktok.com/@kopi.kita25" target="_blank" rel="noopener noreferrer">TikTok Kopi Kita</a>.</label>
+                        <div class="small text-white-50 mt-1">Status follow tidak diverifikasi otomatis.</div>
+                    </div>
+                </form>
+                <div id="promo-feedback" class="text-white fw-semibold mt-3" role="status" aria-live="polite" style="display:none;"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Offer End -->
+
+
+    <!-- Menu Start -->
+    <div id="menu-section" class="container-fluid pt-5">
+        <div class="container">
+            <div class="section-title kk-reveal">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Menu &amp; Harga</h4>
+                <h1 class="display-4">Menu Ramah Dikantong!</h1>
+                <p class="text-muted small mt-2">Harga promo hanya berlaku setelah voucher 20% diaktifkan; tanpa voucher, harga normal berlaku.</p>
+                <div class="mt-3">
+                    <div class="menu-tabs">
+                        <button type="button" class="menu-tab-btn active" data-filter="all" aria-pressed="true">Semua Menu</button>
+                        <button type="button" class="menu-tab-btn" data-filter="hot" aria-pressed="false">Hot Coffee</button>
+                        <button type="button" class="menu-tab-btn" data-filter="ice" aria-pressed="false">Ice Coffee</button>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 px-lg-4 menu-column-anim" data-category="hot">
+                    <h2 class="mb-4">Hot Coffee</h2>
+                    <div class="menu-row-item d-flex align-items-center kk-reveal" data-menu="Americano" data-temp="Hot" role="button" tabindex="0" aria-label="Pilih Americano (Hot)" aria-pressed="false">
+                        <div class="menu-thumb-wrap me-3">
+                            <img src="img/menu-hot.jpg" alt="Hot Americano">
+                        </div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <h4 class="mb-0 pe-2">Americano (Hot)</h4>
+                                <span class="menu-price-tag">8k</span>
+                            </div>
+                            <p class="mb-1"><span class="price-strike">Rp 10.000</span><span class="price-promo">Rp 8.000 (voucher aktif)</span></p>
+                            <p class="mb-1 small">Ekstrak kopi hitam hangat yang ringan dan clean, cocok untuk menambah fokus saat kuliah pagi atau coding.</p>
+                            <span class="menu-hover-action">Pilih menu ini <i class="fas fa-arrow-right ms-1"></i></span>
+                        </div>
+                    </div>
+                    <div class="menu-row-item d-flex align-items-center kk-reveal" data-menu="Cafe Latte" data-temp="Hot" role="button" tabindex="0" aria-label="Pilih Cafe Latte (Hot)" aria-pressed="false">
+                        <div class="menu-thumb-wrap me-3">
+                            <img src="img/menu-hot.jpg" alt="Hot Cafe Latte">
+                        </div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <h4 class="mb-0 pe-2">Cafe Latte (Hot)</h4>
+                                <span class="menu-price-tag">10k</span>
+                            </div>
+                            <p class="mb-1"><span class="price-strike">Rp 12.500</span><span class="price-promo">Rp 10.000 (voucher aktif)</span></p>
+                            <p class="mb-1 small">Perpaduan espresso dan susu hangat yang creamy dan seimbang, nyaman di lambung untuk teman diskusi kelompok.</p>
+                            <span class="menu-hover-action">Pilih menu ini <i class="fas fa-arrow-right ms-1"></i></span>
+                        </div>
+                    </div>
+                    <div class="menu-row-item d-flex align-items-center kk-reveal" data-menu="Kopi Susu Gula Aren" data-temp="Hot" role="button" tabindex="0" aria-label="Pilih Kopi Susu Gula Aren (Hot)" aria-pressed="false">
+                        <div class="menu-thumb-wrap me-3">
+                            <img src="img/menu-hot.jpg" alt="Hot Kopi Gula Aren">
+                        </div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <h4 class="mb-0 pe-2">Kopi Susu Gula Aren (Hot)</h4>
+                                <span class="menu-price-tag">10k</span>
+                            </div>
+                            <p class="mb-1"><span class="price-strike">Rp 12.500</span><span class="price-promo">Rp 10.000 (voucher aktif)</span></p>
+                            <p class="mb-1 small">Racikan kopi susu klasik dengan manis alami gula aren nusantara. Tersedia pilihan Normal, Less, atau No Sugar.</p>
+                            <span class="menu-hover-action">Pilih menu ini <i class="fas fa-arrow-right ms-1"></i></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 px-lg-4 menu-column-anim" data-category="ice">
+                    <h2 class="mb-4">Ice Coffee</h2>
+                    <div class="menu-row-item d-flex align-items-center kk-reveal" data-menu="Americano" data-temp="Ice" role="button" tabindex="0" aria-label="Pilih Americano (Ice)" aria-pressed="false">
+                        <div class="menu-thumb-wrap me-3">
+                            <img src="img/menu-ice-americano.jpg" alt="Ice Americano">
+                        </div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <h4 class="mb-0 pe-2">Americano (Ice)</h4>
+                                <span class="menu-price-tag">8k</span>
+                            </div>
+                            <p class="mb-1"><span class="price-strike">Rp 10.000</span><span class="price-promo">Rp 8.000 (voucher aktif)</span></p>
+                            <p class="mb-1 small">Kopi hitam dingin yang segar tanpa susu. Pas diminum siang hari biar tetap melek saat praktikum.</p>
+                            <span class="menu-hover-action">Pilih menu ini <i class="fas fa-arrow-right ms-1"></i></span>
+                        </div>
+                    </div>
+                    <div class="menu-row-item d-flex align-items-center kk-reveal" data-menu="Cafe Latte" data-temp="Ice" role="button" tabindex="0" aria-label="Pilih Cafe Latte (Ice)" aria-pressed="false">
+                        <div class="menu-thumb-wrap me-3">
+                            <img src="img/menu-ice-cafe-latte.png" alt="Ice Cafe Latte">
+                        </div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <h4 class="mb-0 pe-2">Cafe Latte (Ice)</h4>
+                                <span class="menu-price-tag">10k</span>
+                            </div>
+                            <p class="mb-1"><span class="price-strike">Rp 12.500</span><span class="price-promo">Rp 10.000 (voucher aktif)</span></p>
+                            <p class="mb-1 small">Es kopi susu lembut dengan rasa espresso yang halus dan susu segar yang menyegarkan.</p>
+                            <span class="menu-hover-action">Pilih menu ini <i class="fas fa-arrow-right ms-1"></i></span>
+                        </div>
+                    </div>
+                    <div class="menu-row-item d-flex align-items-center kk-reveal" data-menu="Kopi Susu Gula Aren" data-temp="Ice" role="button" tabindex="0" aria-label="Pilih Kopi Susu Gula Aren (Ice)" aria-pressed="false">
+                        <div class="menu-thumb-wrap me-3">
+                            <img src="img/menu-ice-gula-aren.jpg" alt="Ice Kopi Gula Aren">
+                        </div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <h4 class="mb-0 pe-2">Kopi Susu Gula Aren (Ice)</h4>
+                                <span class="menu-price-tag">10k</span>
+                            </div>
+                            <p class="mb-1"><span class="price-strike">Rp 12.500</span><span class="price-promo">Rp 10.000 (voucher aktif)</span></p>
+                            <p class="mb-1 small">Menu favorit mahasiswa: es kopi susu berpadu sirup gula aren legit yang menyegarkan.</p>
+                            <span class="menu-hover-action">Pilih menu ini <i class="fas fa-arrow-right ms-1"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Menu End -->
+
+
+    <!-- Order / Reservation Start -->
+    <div id="order-section" class="container-fluid reservation position-relative overlay-top overlay-bottom my-5 py-5">
+        <div class="container py-3">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 kk-reveal">
+                    <div class="p-3 p-md-4">
+                        <div class="mb-4">
+                            <h1 class="display-3 text-primary">20% OFF</h1>
+                            <h2 class="text-white">Mager Keluar? Hubungi Kami!</h2>
+                        </div>
+                        <p class="text-white">Sistem pemesanan online sederhana yang memudahkan mahasiswa. Aktifkan voucher 20% terlebih dahulu untuk mendapat potongan; jika belum aktif, pesanan tetap memakai harga normal sebelum dikirim ke WhatsApp.</p>
+                        <ul class="list-inline text-white m-0">
+                            <li class="py-2"><i class="fa fa-check text-primary me-3"></i>Pembayaran mudah via Tunai (COD) atau QRIS</li>
+                            <li class="py-2"><i class="fa fa-check text-primary me-3"></i>Gratis pengantaran area kampus UMP</li>
+                            <li class="py-2"><i class="fa fa-check text-primary me-3"></i>Bebas pilih varian Ice/Hot &amp; level gula</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6 kk-reveal">
+                    <div class="text-center p-4 p-md-5 glass-panel-dark">
+                        <h2 class="text-white mb-4">PESAN SEKARANG</h2>
+                        <form id="order-form" class="mb-3">
+                            <div class="mb-3 text-start">
+                                <label for="order-name" class="kk-field-label">Nama Pemesan</label>
+                                <input type="text" id="order-name" class="form-control p-3" placeholder="Masukkan nama kamu" required="required" />
+                            </div>
+                            <div class="mb-3 text-start">
+                                <label for="order-location" class="kk-field-label">Lokasi Antar</label>
+                                <input type="text" id="order-location" class="form-control p-3" placeholder="Contoh: Lab TI / Perpustakaan UMP" autocomplete="street-address" required />
+                            </div>
+                            <div class="mb-3 text-start">
+                                <label for="order-phone" class="kk-field-label">Nomor WhatsApp Aktif</label>
+                                <input type="tel" id="order-phone" class="form-control p-3" placeholder="Contoh: 6287830734620" inputmode="tel" autocomplete="tel" required />
+                            </div>
+                            <div class="mb-3 text-start">
+                                <label for="order-menu" class="kk-field-label">Pilih Menu</label>
+                                <select id="order-menu" class="form-select px-3" style="height: 48px;" required>
+                                    <option value="Americano" data-price="10000" selected>Americano (normal Rp 10.000 / voucher Rp 8.000)</option>
+                                    <option value="Cafe Latte" data-price="12500">Cafe Latte (normal Rp 12.500 / voucher Rp 10.000)</option>
+                                    <option value="Kopi Susu Gula Aren" data-price="12500">Kopi Susu Gula Aren (normal Rp 12.500 / voucher Rp 10.000)</option>
+                                </select>
+                            </div>
+                            <div class="row g-3">
+                                <div class="mb-3 col-sm-6 text-start">
+                                    <label for="order-temp" class="kk-field-label">Varian Suhu</label>
+                                    <select id="order-temp" class="form-select px-3" style="height: 48px;">
+                                        <option value="Ice" selected>Ice (Dingin)</option>
+                                        <option value="Hot">Hot (Panas)</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3 col-sm-6 text-start">
+                                    <label for="order-sugar" class="kk-field-label">Level Gula</label>
+                                    <select id="order-sugar" class="form-select px-3" style="height: 48px;">
+                                        <option value="Normal Sugar" selected>Normal Sugar</option>
+                                        <option value="Less Sugar">Less Sugar</option>
+                                        <option value="No Sugar">No Sugar</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="row g-3">
+                                <div class="mb-3 col-sm-6 text-start">
+                                    <label for="order-qty" class="kk-field-label">Jumlah Cup</label>
+                                    <select id="order-qty" class="form-select px-3" style="height: 48px;">
+                                        <option value="1" selected>1 Cup</option>
+                                        <option value="2">2 Cup</option>
+                                        <option value="3">3 Cup</option>
+                                        <option value="4">4 Cup</option>
+                                        <option value="5">5 Cup</option>
+                                        <option value="6">6 Cup</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3 col-sm-6 text-start">
+                                    <label for="order-payment" class="kk-field-label">Metode Bayar</label>
+                                    <select id="order-payment" class="form-select px-3" style="height: 48px;">
+                                        <option value="Tunai (COD Kampus)" selected>Tunai (COD Kampus)</option>
+                                        <option value="QRIS">QRIS</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-3 text-start">
+                                <label for="order-notes" class="kk-field-label">Catatan Khusus (Opsional)</label>
+                                <textarea id="order-notes" class="form-control p-3" rows="2" placeholder="cth: Diantar jam 10 pagi / Less Ice / R.204 Gedung H"></textarea>
+                            </div>
+                            <div id="voucher-status" class="alert alert-warning text-start small mb-3" role="status" aria-live="polite">Voucher belum aktif. Pesanan akan memakai harga normal sampai voucher diklaim.</div>
+                            <div class="order-summary-box text-white mb-4">
+                                <div class="d-flex justify-content-between small">
+                                    <span>Harga Normal:</span>
+                                    <span id="summary-normal">Rp 10.000</span>
+                                </div>
+                                <div class="d-flex justify-content-between small text-primary">
+                                    <span>Diskon Voucher (20%):</span>
+                                    <span id="summary-discount">Tidak aktif</span>
+                                </div>
+                                <hr class="border-secondary my-2">
+                                <div class="d-flex justify-content-between fw-bold">
+                                    <span>Total Bayar:</span>
+                                    <span id="summary-total" class="text-primary">Rp 10.000</span>
+                                </div>
+                            </div>
+                            <div>
+                                <button class="btn btn-primary w-100 fw-bold py-3" type="submit">Pesan Sekarang via WhatsApp</button>
+                            </div>
+                        </form>
+                        <div id="order-result" class="alert alert-info text-start mt-3 mb-0" role="status" aria-live="polite" style="display:none; border-radius: 14px;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Order / Reservation End -->
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="section-title kk-reveal">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Testimonial</h4>
+                <h1 class="display-4">Kata Teman-Teman</h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel kk-reveal">
+                <div class="testimonial-item testimonial-card">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="img/testimonial-1.jpg" alt="Fuaidi">
+                        <div class="ms-3">
+                            <h5 class="mb-0">Fuaidi</h5>
+                            <i class="small text-muted">Mahasiswa S1 Teknik Informatika</i>
+                        </div>
+                    </div>
+                    <p class="m-0">Es Kopi Susu Gula Arennya pas banget buat nemenin ngerjain tugas praktikum. Harganya di bawah 10 ribu setelah voucher aktif, mantap!</p>
+                </div>
+                <div class="testimonial-item testimonial-card">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="img/testimonial-2.jpg" alt="Sedayu">
+                        <div class="ms-3">
+                            <h5 class="mb-0">Sedayu</h5>
+                            <i class="small text-muted">Mahasiswa S1 Teknik Informatika</i>
+                        </div>
+                    </div>
+                    <p class="m-0">Pesen lewat web tinggal pilih less sugar terus dianter ke area kampus. Praktis banget pas lagi mager keluar kelas.</p>
+                </div>
+                <div class="testimonial-item testimonial-card">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="img/testimonial-3.jpg" alt="Ghossa">
+                        <div class="ms-3">
+                            <h5 class="mb-0">Ghossa</h5>
+                            <i class="small text-muted">Mahasiswa S1 Teknik Informatika</i>
+                        </div>
+                    </div>
+                    <p class="m-0">Americano jadi 8 ribuan setelah voucher aktif, rasanya tetep oke dan bikin melek pas deadline project. Recommended buat anak kos!</p>
+                </div>
+                <div class="testimonial-item testimonial-card">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="img/testimonial-4.jpg" alt="Pamungkas">
+                        <div class="ms-3">
+                            <h5 class="mb-0">Pamungkas</h5>
+                            <i class="small text-muted">Mahasiswa S1 Teknik Informatika</i>
+                        </div>
+                    </div>
+                    <p class="m-0">Cafe Lattenya lembut dan nggak terlalu manis. Konsep web order-nya juga ngebantu banget buat pre-order bareng anak kelas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer text-white mt-5 pt-5 px-0 position-relative overlay-top">
+        <div class="row mx-0 pt-5 px-sm-3 px-lg-5 mt-4">
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-white text-uppercase mb-4" style="letter-spacing: 3px;">Gerai Kami</h4>
+                <p><i class="fa fa-map-marker-alt me-2"></i>Universitas Muhammadiyah Purwokerto</p>
+                <p><i class="fa fa-phone-alt me-2" aria-hidden="true"></i><a class="text-white" href="tel:+6287830734620">+62 878-3073-4620</a></p>
+                <p class="m-0"><i class="fa fa-envelope me-2"></i>kopikitapwt@gmail.com</p>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-white text-uppercase mb-4" style="letter-spacing: 3px;">Ikuti Kami</h4>
+                <p>Pantau update open pre-order dan promo mahasiswa Kopi Kita di media sosial kami.</p>
+                <div class="d-flex justify-content-start">
+                    <a class="btn btn-lg btn-outline-light btn-lg-square me-2" href="https://wa.me/6287830734620" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Kopi Kita"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                    <a class="btn btn-lg btn-outline-light btn-lg-square" href="https://www.tiktok.com/@kopi.kita25?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="TikTok Kopi Kita"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-white text-uppercase mb-4" style="letter-spacing: 3px;">Jam Layanan</h4>
+                <div>
+                    <h6 class="text-white text-uppercase">Senin - Jumat</h6>
+                    <p>08.00 - 17.00 WIB (Jadwal Kuliah)</p>
+                    <h6 class="text-white text-uppercase">Sabtu - Minggu</h6>
+                    <p>Open Pre-Order (By Request)</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-white text-uppercase mb-4" style="letter-spacing: 3px;">Saran &amp; Keluhan</h4>
+                <p>Ada masukan soal rasa kopi atau website kami? Kirimkan pesan singkatmu di sini.</p>
+                <form id="feedback-form" class="w-100">
+                    <div class="kk-inline-group">
+                        <label class="visually-hidden" for="feedback-input">Saran atau keluhan</label>
+                        <input type="text" id="feedback-input" class="form-control" placeholder="Tulis saran atau keluhan" required>
+                        <button class="btn btn-primary fw-bold" type="submit">Kirim</button>
+                    </div>
+                </form>
+                <small id="feedback-status" class="text-primary mt-2 d-block" role="status" aria-live="polite" style="display:none;"></small>
+            </div>
+        </div>
+        <div class="container-fluid text-center text-white border-top mt-4 py-4 px-sm-3 px-md-5" style="border-color: rgba(256, 256, 256, .1) !important;">
+            <p class="mb-2 text-white">Copyright &copy; <a class="fw-bold" href="index.html">Kopi Kita</a>. Tugas Kewirausahaan Teknik Informatika.</p>
+
+            <!--/*** The author’s attribution link below must remain intact on your website. ***/-->
+            <!--/*** If you wish to remove this credit link, please purchase the Pro Version from https://htmlcodex.com . ***/-->
+            <p class="m-0 text-white">Developed by <a class="fw-bold" href="about.html">Kopi Kita IT</a> &bull; Template base by <a class="fw-bold" href="https://htmlcodex.com">HTML Codex</a></p>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6287830734620?text=Halo%20Kopi%20Kita!%20Saya%20ingin%20tanya%20menu%20dan%20pemesanan." target="_blank" rel="noopener noreferrer" class="kk-float-wa kk-float-wa-pulse" aria-label="Chat WhatsApp Kopi Kita">
+        <i class="fab fa-whatsapp"></i>
+        <span class="kk-float-wa-tooltip">Pesan / Tanya Admin</span>
+    </a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

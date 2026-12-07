@@ -1,0 +1,994 @@
+/* =========================================================
+   KOPI KITA - Refined Editorial Coffee Theme
+   Typography : Fraunces (Display/Brand) + Plus Jakarta Sans (UI/Body)
+   Glassmorphism: Selective (Floating Navbar, Submenu, Dark Photo Panels)
+   ========================================================= */
+
+:root {
+    --kk-primary: #DA9F5B;
+    --kk-primary-dark: #BA7D38;
+    --kk-espresso: #2B1B17;
+    --kk-espresso-deep: #1E120F;
+    --kk-cream: #FFFBF2;
+    --kk-text: #4A3B36;
+    --kk-muted: #7C6D68;
+    --kk-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --bs-primary: #DA9F5B;
+    --bs-primary-rgb: 218, 159, 91;
+    --bs-secondary: #33211D;
+    --bs-secondary-rgb: 51, 33, 29;
+    --bs-light: #FFFBF2;
+    --bs-light-rgb: 255, 251, 242;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--kk-cream);
+    color: var(--kk-text);
+    overflow-x: hidden;
+}
+
+h1, h2, .h1, .h2, .display-1, .display-2, .display-3, .display-4, .navbar-brand h1 {
+    font-family: 'Fraunces', Georgia, serif !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em;
+}
+
+h3, h4, h5, h6, .h3, .h4, .h5, .h6,
+.btn, .nav-link, .dropdown-item, .form-control, .form-select, p, span, li, small, label {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.btn-primary {
+    --bs-btn-color: #2B1B17;
+    --bs-btn-bg: rgba(218, 159, 91, 0.84);
+    --bs-btn-border-color: rgba(255, 255, 255, 0.52);
+    --bs-btn-hover-color: #2B1B17;
+    --bs-btn-hover-bg: rgba(197, 143, 82, 0.94);
+    --bs-btn-hover-border-color: rgba(255, 255, 255, 0.68);
+    --bs-btn-active-color: #2B1B17;
+    --bs-btn-active-bg: rgba(186, 125, 56, 0.96);
+    --bs-btn-active-border-color: #A96E31;
+    --bs-btn-focus-shadow-rgb: 186, 125, 56;
+    background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0.04) 58%, rgba(43, 27, 23, 0.04));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 7px 18px rgba(43, 27, 23, 0.16);
+    -webkit-backdrop-filter: blur(12px) saturate(145%);
+    backdrop-filter: blur(12px) saturate(145%);
+    transition: transform 0.22s var(--kk-ease), box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.52), 0 10px 24px rgba(43, 27, 23, 0.2);
+}
+
+.btn-primary:active {
+    transform: translateY(0) scale(0.985);
+}
+
+.btn-secondary {
+    --bs-btn-color: #FFFFFF;
+    --bs-btn-bg: rgba(82, 91, 99, 0.92);
+    --bs-btn-border-color: rgba(255, 255, 255, 0.5);
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-hover-bg: rgba(69, 78, 86, 0.95);
+    --bs-btn-hover-border-color: rgba(255, 255, 255, 0.68);
+    --bs-btn-active-color: #FFFFFF;
+    --bs-btn-active-bg: rgba(59, 67, 74, 0.97);
+    --bs-btn-focus-shadow-rgb: 82, 91, 99;
+    background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.015) 62%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38), 0 7px 18px rgba(43, 27, 23, 0.14);
+    -webkit-backdrop-filter: blur(12px) saturate(145%);
+    backdrop-filter: blur(12px) saturate(145%);
+    transition: transform 0.22s var(--kk-ease), box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.btn-secondary:hover {
+    transform: translateY(-2px);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 10px 24px rgba(43, 27, 23, 0.18);
+}
+
+.btn-secondary:active {
+    transform: translateY(0) scale(0.985);
+}
+
+.btn-outline-light {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.58);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    -webkit-backdrop-filter: blur(12px) saturate(145%);
+    backdrop-filter: blur(12px) saturate(145%);
+}
+
+.btn-outline-light:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.78);
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.48) !important;
+    background-color: rgba(255, 255, 255, 0.08);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.text-primary {
+    color: #DA9F5B !important;
+}
+
+.btn-outline-light .fa-tiktok {
+    color: #FFFFFF;
+    font-size: 1.15em;
+    text-shadow: -1.25px -1px 0 #25F4EE, 1.25px 1px 0 #FE2C55;
+}
+
+.menu-row-item[role="button"] {
+    cursor: pointer;
+}
+
+.menu-row-item[role="button"]:focus-visible,
+.menu-tab-btn:focus-visible {
+    outline: 3px solid var(--kk-primary-dark);
+    outline-offset: 3px;
+}
+
+/* =========================================================
+   Navbar & Dropdown Submenu (Clean Glass on Scroll, Bug-Free Caret)
+   ========================================================= */
+.nav-bar {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1030;
+    background: linear-gradient(180deg, rgba(24, 14, 11, 0.72) 0%, rgba(24, 14, 11, 0) 100%);
+    transition: background-color 0.35s ease, backdrop-filter 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    border-bottom: 1px solid transparent;
+}
+
+.nav-bar.nav-scrolled {
+    background: rgba(30, 18, 15, 0.78) !important;
+    backdrop-filter: blur(18px) saturate(165%);
+    -webkit-backdrop-filter: blur(18px) saturate(165%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 10px 30px rgba(15, 8, 6, 0.22);
+}
+
+.nav-bar .navbar {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0.75rem 1rem !important;
+    transition: padding 0.3s ease;
+}
+
+.nav-bar.nav-scrolled .navbar {
+    padding: 0.5rem 1rem !important;
+}
+
+.nav-bar .navbar-brand h1 {
+    font-size: 1.75rem !important;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    padding: 0.5rem 0.9rem !important;
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    color: rgba(255, 251, 242, 0.9) !important;
+    white-space: nowrap;
+    transition: color 0.25s ease, opacity 0.25s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+    color: var(--kk-primary) !important;
+}
+
+/* Fix dropdown caret alignment cleanly */
+.navbar .dropdown-toggle::after {
+    vertical-align: 0.15em;
+    margin-left: 0.4em;
+    transition: transform 0.25s var(--kk-ease);
+}
+
+.navbar .dropdown.show .dropdown-toggle::after {
+    transform: rotate(180deg);
+}
+
+/* Submenu Glass Dropdown */
+.navbar .dropdown-menu {
+    background: rgba(34, 21, 18, 0.86);
+    backdrop-filter: blur(18px) saturate(170%);
+    -webkit-backdrop-filter: blur(18px) saturate(170%);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 14px;
+    padding: 6px;
+    margin-top: 8px;
+    box-shadow: 0 16px 36px rgba(14, 7, 5, 0.32);
+}
+
+@media (min-width: 992px) {
+    .navbar .dropdown-menu {
+        display: block;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-6px);
+        transition: opacity 0.22s var(--kk-ease), transform 0.22s var(--kk-ease), visibility 0.22s;
+        pointer-events: none;
+    }
+
+    .navbar .dropdown-menu.show {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+        pointer-events: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Original template layout rules retained after replacing the Bootstrap 4 bundle. */
+.container-fluid.nav-bar {
+    position: absolute;
+    z-index: 9;
+}
+
+@media (max-width: 991.98px) {
+    .container-fluid.nav-bar {
+        position: relative;
+        background: #33211D;
+    }
+}
+
+.overlay-top::before,
+.overlay-bottom::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 15px;
+    left: 0;
+    z-index: 1;
+}
+
+.overlay-top::before {
+    top: -1px;
+    background: url(../img/overlay-top.png);
+}
+
+.overlay-bottom::after {
+    bottom: -1px;
+    background: url(../img/overlay-bottom.png);
+}
+
+.carousel-caption {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(51, 33, 29, 0.7);
+    z-index: 1;
+}
+
+.section-title {
+    position: relative;
+    padding: 115px 0 35px;
+    text-align: center;
+}
+
+.section-title::after {
+    position: absolute;
+    content: "";
+    width: 2px;
+    height: 100px;
+    top: 0;
+    left: 50%;
+    margin-left: 1px;
+    background: #DA9F5B;
+}
+
+.service-icon {
+    margin-right: 15px;
+    width: 45px;
+    height: 45px;
+    font-size: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 45px;
+    color: #33211D;
+    background: #DA9F5B;
+}
+
+.service-icon-panel {
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
+    overflow: hidden;
+    border: 1px solid rgba(218, 159, 91, 0.35);
+    border-radius: 12px;
+    background: linear-gradient(145deg, rgba(218, 159, 91, 0.18), rgba(255, 251, 242, 0.9));
+    box-shadow: 0 8px 24px rgba(51, 33, 29, 0.08);
+}
+
+.service-icon-panel::before {
+    position: absolute;
+    content: "";
+    width: 70%;
+    height: 70%;
+    top: 15%;
+    left: 15%;
+    border: 1px solid rgba(218, 159, 91, 0.22);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.32);
+}
+
+.service-icon-panel .service-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 48%;
+    height: 48%;
+    margin: 0;
+    transform: translate(-50%, -50%);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    border-radius: 50%;
+    box-shadow: 0 8px 18px rgba(51, 33, 29, 0.16);
+}
+
+.menu-price {
+    position: absolute;
+    margin: 0;
+    top: -5px;
+    right: 10px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 45px;
+    color: #33211D;
+    background: #DA9F5B;
+}
+
+.testimonial-carousel .owl-dots {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.testimonial-carousel .owl-dot {
+    position: relative;
+    display: inline-block;
+    margin: 0 5px;
+    width: 20px;
+    height: 20px;
+    border-radius: 20px;
+    background: #DA9F5B;
+    transition: 0.5s;
+}
+
+.testimonial-carousel .owl-dot.active {
+    width: 40px;
+    background: #33211D;
+}
+
+.testimonial-carousel .owl-item img {
+    width: 80px;
+    height: 80px;
+}
+
+.contact-form .help-block ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.reservation,
+.page-header,
+.offer,
+.footer {
+    background: linear-gradient(rgba(51, 33, 29, 0.9), rgba(51, 33, 29, 0.9)), url(../img/bg.jpg);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.navbar .dropdown-item {
+    color: rgba(255, 251, 242, 0.9);
+    border-radius: 9px;
+    padding: 8px 14px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item.active {
+    background: rgba(218, 159, 91, 0.22);
+    color: #FFE0B5;
+    padding-left: 18px;
+}
+
+.nav-cta-btn {
+    border-radius: 999px !important;
+    padding: 0.5rem 1.25rem !important;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+@media (max-width: 991.98px) {
+    .nav-bar {
+        background: rgba(30, 18, 15, 0.92) !important;
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+    }
+    .navbar-collapse {
+        padding: 10px 0 6px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        margin-top: 8px;
+    }
+}
+
+/* =========================================================
+   Hero & Page Header
+   ========================================================= */
+.carousel-item > img {
+    min-height: 460px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    padding-top: 72px;
+}
+
+.hero-eyebrow {
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--kk-primary);
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    text-shadow: 0 6px 28px rgba(0, 0, 0, 0.45);
+}
+
+.page-header-inner {
+    min-height: 360px !important;
+    padding-top: 84px !important;
+    padding-bottom: 30px;
+}
+
+/* =========================================================
+   Selective Rounded Pictures (Only Where Photos Benefit)
+   ========================================================= */
+.kk-rounded-photo {
+    border-radius: 16px !important;
+    box-shadow: 0 10px 24px rgba(43, 27, 23, 0.12);
+    transition: transform 0.35s var(--kk-ease), box-shadow 0.35s var(--kk-ease);
+}
+
+.kk-rounded-photo:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(43, 27, 23, 0.18);
+}
+
+.about-artwork-frame {
+    width: 100%;
+    overflow: hidden;
+}
+
+.about-cup-img {
+    display: block;
+    max-height: 380px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    margin: 0 auto;
+    transition: transform 0.45s var(--kk-ease);
+}
+
+@media (min-width: 992px) {
+    .about-cup-img {
+        width: 100%;
+        max-width: none;
+        max-height: none;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .about-artwork-frame {
+        max-width: 380px;
+        margin: 0 auto;
+    }
+}
+
+.about-cup-img:hover {
+    transform: scale(1.03);
+}
+
+.testimonial-carousel .owl-stage-outer {
+    padding: 10px 4px 18px;
+}
+
+.testimonial-carousel .owl-item img {
+    width: 68px !important;
+    height: 68px !important;
+    border-radius: 50% !important;
+    object-fit: cover;
+    box-shadow: 0 6px 14px rgba(43, 27, 23, 0.12);
+}
+
+.testimonial-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(43, 27, 23, 0.08);
+    border-radius: 16px;
+    padding: 24px;
+    min-height: 210px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 8px 24px rgba(43, 27, 23, 0.05);
+    transition: transform 0.3s var(--kk-ease), box-shadow 0.3s var(--kk-ease);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(43, 27, 23, 0.09);
+}
+
+/* =========================================================
+   Selective Glassmorphism (Over Dark Background Photos Only)
+   ========================================================= */
+.glass-panel-dark {
+    background: rgba(32, 19, 16, 0.56) !important;
+    backdrop-filter: blur(22px) saturate(175%);
+    -webkit-backdrop-filter: blur(22px) saturate(175%);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 22px;
+    box-shadow: 0 22px 50px rgba(12, 6, 4, 0.34),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.offer-glass-panel {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+}
+
+.reservation-framed {
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+/* =========================================================
+   Clean Editorial Menu & Subtle Filter Tabs (No AI Slop)
+   ========================================================= */
+.menu-tabs {
+    display: inline-flex;
+    border-bottom: 1px solid rgba(43, 27, 23, 0.12);
+    gap: 24px;
+}
+
+.menu-tab-btn {
+    position: relative;
+    border: none;
+    background: transparent;
+    color: var(--kk-muted);
+    font-weight: 600;
+    font-size: 0.96rem;
+    padding: 10px 4px;
+    cursor: pointer;
+    transition: color 0.25s ease;
+}
+
+.menu-tab-btn::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 2px;
+    background: var(--kk-primary);
+    transform: scaleX(0);
+    transition: transform 0.28s var(--kk-ease);
+}
+
+.menu-tab-btn:hover,
+.menu-tab-btn.active {
+    color: var(--kk-espresso);
+}
+
+.menu-tab-btn.active::after {
+    transform: scaleX(1);
+}
+
+.menu-row-item {
+    cursor: pointer;
+    padding: 16px;
+    margin-bottom: 14px;
+    border-radius: 14px;
+    border: 1px solid rgba(43, 27, 23, 0.08);
+    background: rgba(255, 255, 255, 0.65);
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s var(--kk-ease), box-shadow 0.25s ease;
+}
+
+.menu-row-item:focus-visible,
+.menu-tab-btn:focus-visible,
+.kk-float-wa:focus-visible,
+.back-to-top:focus-visible {
+    outline: 3px solid #2B1B17;
+    outline-offset: 3px;
+}
+
+.menu-row-item:focus-visible {
+    background: #FFFFFF;
+    border-color: var(--kk-primary);
+}
+
+.menu-row-item:hover {
+    background: #FFFFFF;
+    border-color: rgba(218, 159, 91, 0.55);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(43, 27, 23, 0.07);
+}
+
+.menu-row-item:active {
+    transform: scale(0.985);
+}
+
+.menu-row-item.menu-selected {
+    background: #FFFFFF;
+    border-color: var(--kk-primary);
+    box-shadow: 0 8px 22px rgba(218, 159, 91, 0.18);
+}
+
+.menu-thumb-wrap {
+    flex-shrink: 0;
+    width: 78px;
+    height: 78px;
+}
+
+.menu-thumb-wrap img {
+    width: 78px;
+    height: 78px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.menu-price-tag {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--kk-espresso);
+    white-space: nowrap;
+}
+
+.menu-hover-action {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--kk-primary-dark);
+    opacity: 0;
+    transform: translateX(-6px);
+    transition: opacity 0.22s ease, transform 0.22s var(--kk-ease);
+}
+
+.menu-row-item:hover .menu-hover-action,
+.menu-row-item.menu-selected .menu-hover-action {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.price-strike {
+    text-decoration: line-through;
+    color: #9A8D88;
+    font-size: 0.85rem;
+    margin-right: 6px;
+}
+
+.price-promo {
+    color: var(--kk-primary-dark);
+    font-weight: 700;
+    font-size: 0.88rem;
+}
+
+/* =========================================================
+   Buttons, Forms & Dark Glass Order Controls
+   ========================================================= */
+.btn {
+    border-radius: 10px;
+    font-weight: 600;
+    transition: transform 0.22s var(--kk-ease), box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.form-control, .form-select {
+    border-radius: 10px;
+    transition: border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.glass-panel-dark .form-control,
+.glass-panel-dark .form-select {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    color: #FFFBF2 !important;
+    border-color: rgba(218, 159, 91, 0.55) !important;
+}
+
+.glass-panel-dark .form-control::placeholder {
+    color: rgba(255, 251, 242, 0.62) !important;
+}
+
+.form-select option {
+    background-color: #2B1B17;
+    color: #FFFBF2;
+}
+
+.kk-field-label {
+    display: block;
+    text-align: left;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: rgba(255, 251, 242, 0.82);
+    margin-bottom: 5px;
+}
+
+.kk-inline-group {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.kk-inline-group .form-control {
+    height: 46px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #FFFBF2;
+    padding: 0 16px;
+}
+
+.kk-inline-group .form-control::placeholder {
+    color: rgba(255, 251, 242, 0.65);
+}
+
+.kk-inline-group .btn {
+    height: 46px;
+    padding: 0 20px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.voucher-claim-box {
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.voucher-follow-check:checked {
+    background-color: var(--kk-primary-dark);
+    border-color: var(--kk-primary-dark);
+}
+
+.order-summary-box {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 14px;
+    padding: 14px 16px;
+    text-align: left;
+}
+
+/* Contact Info Clean Card */
+.contact-info-box {
+    background: #FFFFFF;
+    border: 1px solid rgba(43, 27, 23, 0.08);
+    border-radius: 16px;
+    padding: 24px 18px;
+    box-shadow: 0 6px 20px rgba(43, 27, 23, 0.04);
+}
+
+/* =========================================================
+   Subtle Toast & Scroll Reveal
+   ========================================================= */
+.kk-toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(80px);
+    background: rgba(30, 18, 15, 0.88);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    color: #FFFBF2;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+    z-index: 1080;
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.3s var(--kk-ease), opacity 0.25s ease;
+    max-width: calc(100% - 32px);
+    text-align: center;
+}
+
+.kk-toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+.kk-reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.55s var(--kk-ease), transform 0.55s var(--kk-ease);
+}
+
+.kk-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.menu-column-anim {
+    transition: opacity 0.28s ease, transform 0.28s var(--kk-ease);
+}
+
+.menu-column-hidden {
+    display: none !important;
+}
+
+@media (max-width: 767.98px) {
+    .offer-glass-panel {
+        padding: 1.8rem 1.25rem;
+    }
+    .menu-thumb-wrap,
+    .menu-thumb-wrap img {
+        width: 64px;
+        height: 64px;
+    }
+    .menu-hover-action {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* =========================================================
+   Floating WhatsApp Button Widget & Back to Top Layout
+   ========================================================= */
+.kk-float-wa {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 58px;
+    height: 58px;
+    background-color: #25D366;
+    color: #FFFFFF !important;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.42);
+    z-index: 1050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none !important;
+    transition: transform 0.3s var(--kk-ease), box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.kk-float-wa:hover {
+    background-color: #20ba5a;
+    transform: scale(1.08) translateY(-2px);
+    box-shadow: 0 12px 28px rgba(37, 211, 102, 0.55);
+}
+
+.kk-float-wa-tooltip {
+    position: absolute;
+    right: 68px;
+    background: rgba(30, 18, 15, 0.92);
+    backdrop-filter: blur(12px);
+    color: #FFFBF2;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(10px);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+    pointer-events: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.kk-float-wa:hover .kk-float-wa-tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+@keyframes kkPulseWa {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+    }
+    70% {
+        box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+.kk-float-wa-pulse {
+    animation: kkPulseWa 2.2s infinite;
+}
+
+/* Back to Top button positioning so it stacks vertically above or beside WhatsApp */
+.back-to-top {
+    position: fixed !important;
+    right: 28px !important;
+    bottom: 96px !important;
+    z-index: 1049 !important;
+    width: 48px !important;
+    height: 48px !important;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50% !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+}
+
+@media (max-width: 575.98px) {
+    .kk-inline-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .kk-inline-group .btn {
+        width: 100%;
+    }
+
+    .kk-float-wa {
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        font-size: 26px;
+    }
+    .kk-float-wa-tooltip {
+        display: none;
+    }
+    .back-to-top {
+        right: 20px !important;
+        bottom: 78px !important;
+        width: 42px !important;
+        height: 42px !important;
+    }
+}
+
+
